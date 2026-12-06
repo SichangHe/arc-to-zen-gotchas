@@ -5,6 +5,10 @@ Scripts for moving from Arc to Zen (Firefox fork) on macOS, written alongside
 the blog post [Moving from Arc to Zen: the Tricky Bits](https://sichanghe.github.io/blogs/arc_to_zen.html).
 They cover what Zen's built-in importer does not.
 
+These are cleaned-up rewrites of the scripts used in the actual migration, not the originals.
+The `url_hash` function was checked against a real Zen database; the history and cookie writers
+have not been re-run end to end, so treat them as a starting point.
+
 Quit both browsers and back up your Zen profile before running anything.
 Run on a copy first, then compare counts.
 
